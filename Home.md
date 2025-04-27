@@ -12,4 +12,4 @@ This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
 
 $\(\require{html}  x \href{javascript:alert(document.domain) }{=} y^2 + 1  \)$
 
-$\( \sqrt{3x-1}+(1+x)^2 )$
+$   \sqrt{3x-1}+(1+x)^2   $
