@@ -29,3 +29,7 @@ $\verb|\sqrt{x}|$
 xxxxxxxxxxxxxxxx
 $\enclose{circle}[mathcolor="red"> foooooooooooooooo]{x}$
 xxxxxxxxxxxxxxxx
+
+xxxxxxxxxxxxxxxx
+$<script>helo</script>$
+xxxxxxxxxxxxxxxx
