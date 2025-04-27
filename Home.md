@@ -8,6 +8,8 @@ Welcome to the runnertest wiki!
 
 <a href="https://index.hu">hello2</a>
 
+$\autoload-all\sqrt{3x-1}+(1+x)^2$
+
 This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
 
 $\require{html}x\href{javascript:alert(document.domain)}{=}y^2+1$
