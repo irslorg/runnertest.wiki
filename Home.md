@@ -23,3 +23,5 @@ $\href{index.html}{=}y^2+1$
 $\[\setOptions{tagSide=left} E = mc^2 \tag{1}\]$
 
 $\shoveleft{helo}$
+
+$\verb|\sqrt{x}|$
