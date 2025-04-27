@@ -27,5 +27,5 @@ $\shoveleft{helo}$
 $\verb|\sqrt{x}|$
 
 xxxxxxxxxxxxxxxx
-$\enclose{circle}[mathcolor="red"]{x}$
+$\enclose{circle}[mathcolor="red"> foooooooooooooooo]{x}$
 xxxxxxxxxxxxxxxx
