@@ -25,3 +25,6 @@ $\[\setOptions{tagSide=left} E = mc^2 \tag{1}\]$
 $\shoveleft{helo}$
 
 $\verb|\sqrt{x}|$
+
+
+$$\enclose{circle}[mathcolor="red"]{x}$$
