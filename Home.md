@@ -15,3 +15,5 @@ $\require{html}x\href{javascript:alert(document.domain)}{=}y^2+1$
 $\sqrt{3x-1}+(1+x)^2$
 
 $\href{index.html}{=}y^2+1$
+
+$\[\setOptions{tagSide=left} E = mc^2 \tag{1}\]$
