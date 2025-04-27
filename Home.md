@@ -7,3 +7,5 @@ Welcome to the runnertest wiki!
 </form>
 
 <a href="https://index.hu">hello2</a>
+
+This sentence uses `$` delimiters to show math inline: $\sqrt{3x-1}+(1+x)^2$
