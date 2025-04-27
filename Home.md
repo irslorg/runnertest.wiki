@@ -26,5 +26,6 @@ $\shoveleft{helo}$
 
 $\verb|\sqrt{x}|$
 
-
-$$\enclose{circle}[mathcolor="red"]{x}$$
+xxxxxxxxxxxxxxxx
+$\enclose{circle}[mathcolor="red"]{x}$
+xxxxxxxxxxxxxxxx
